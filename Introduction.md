@@ -3,12 +3,12 @@
 <br>
 <br>
 
-## 주요 링크
+# 주요 링크
 - [Branch 구조 및 PR 규칙](./Branch-구조-및-PR-규칙)
 <br>
 <br>
 
-## 프로젝트 상태
+# 프로젝트 상태
 현재 버전: **v1.0**  
 상태: **Active development**
 <br>
