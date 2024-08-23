@@ -1,10 +1,29 @@
 # Branch 구조
-- **main**: 배포 가능한 안정된 코드 유지.
-- **develop**: 모든 새로운 기능과 수정 사항이 통합되는 branch.
-- **release-*`: Release 준비를 위한 최종 테스트 및 수정.
-- **feature-*`: 개별 기능 개발.
-- **bugfix-*`: 버그 수정.
-- **hotfix-*`: 프로덕션에서의 긴급 버그 수정.
+
+- **`main`**
+    - **목적**: 배포 가능한 안정적이고 검증된 코드를 유지
+    - **병합 대상**: 모든 최종 코드가 이 branch에 병합
+
+- **`develop`**
+    - **목적**: 모든 새로운 기능과 수정 사항을 통합하여 다음 release를 준비
+    - **병합 대상**: `feature-*`, `bugfix-*`, `hotfix-*` branch가 이 branch로 병합됨
+
+- **`release-*`** 
+    - **목적**: 릴리스 준비를 위한 최종 테스트 및 수정
+    - **병합 대상**: `develop` branch에서 파생되며, 최종적으로 `main` branch로 병합됨
+
+- **`feature-*`** 
+    - **목적**: 개별 기능 개발
+    - **병합 대상**: 개발 완료 후 `develop` branch로 병합됨
+
+- **`bugfix-*`** 
+    - **목적**: 버그 수정
+    - **병합 대상**: 수정 완료 후 `develop` branch로 병합됨
+
+- **`hotfix-*`** 
+    - **목적**: 프로덕션에서 발생한 긴급 버그 수정
+    - **병합 대상**: `main` branch에서 파생되며, 수정 완료 후 `main` 및 `develop` branch로 병합됨
+
 <br>
 <br>
 
